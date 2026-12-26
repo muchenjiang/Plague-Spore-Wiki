@@ -29,4 +29,3 @@ node build.mjs ../wiki-source
 ```
 
 先在本地打开 `index.html` 检查改动，再把生成的 `pages.js` 提交到主分支。添加新篇目时同步更新 `build.mjs` 中的导航条目和 Wiki 侧栏。
-
