@@ -11,6 +11,7 @@ const chapters=[
  ['生物与材料','生物与材料','materials','dead_eye','图鉴与战斗'],
  ['装备与修补','装备与修补','gear','plague_armor','图鉴与战斗'],
  ['弹药与爆燃','弹药与爆燃','ammo','plague_launcher','图鉴与战斗'],
+ ['菌丝母体','菌丝母体','boss','plague_awakener','图鉴与战斗'],
  ['核心与共生','核心与共生','core','dormant_spore_core','领地与生态'],
  ['菌丝建筑','菌丝建筑','buildings','plague_homing_node','领地与生态'],
  ['投喂与空壳兵','投喂与空壳兵','feeding','corrupt_berry','领地与生态'],

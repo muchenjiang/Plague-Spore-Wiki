@@ -1,22 +1,22 @@
 # <img src="icons/plague_core.png" width="52" align="middle" alt=""> 瘟疫孢子 · Plague Spore
 
-《饥荒联机版》模组中文玩家 Wiki　·　作者 **沐小白**　·　适用 **v1.4.1**
+《饥荒联机版》模组中文玩家 Wiki　·　作者 **沐小白**　·　适用 **v3.0.0**
 
 **[阅读 GitHub Wiki](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki)**　｜　**[搜索玩家手册](https://muchenjiang.github.io/Plague-Spore-Wiki/)**
 
-从[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3861576128)获取模组。1.4.1 新增「均衡」和「增强」两档，可在[房主指南](https://muchenjiang.github.io/Plague-Spore-Wiki/#server)对照数值。
+从[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3861576128)获取模组。3.0.0 开放六阶共生、工兵调岗和[菌丝母体战](https://muchenjiang.github.io/Plague-Spore-Wiki/#boss)。房主可在[房主指南](https://muchenjiang.github.io/Plague-Spore-Wiki/#server)对照数值预设和母体难度。
 
 第一次发现紫色地皮？先在边缘找毒棘孢虫，拿到孢子微粒和荧光毒棘后，回炼金引擎做一面防毒护盾。想体验菌丝建筑与高阶武器，记得保留天然核心。
 
 | 主题 | 入口 |
 | --- | --- |
 | 起步与路线 | [新手入门](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/新手入门) · [核心与共生](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/核心与共生) |
-| 物品与掉落 | [24 条配方](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/配方图鉴) · [生物与材料](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/生物与材料) |
-| 战斗 | [装备与修补](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/装备与修补) · [弹药与爆燃](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/弹药与爆燃) |
+| 物品与掉落 | [33 条配方](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/配方图鉴) · [生物与材料](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/生物与材料) |
+| 战斗 | [菌丝母体](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/菌丝母体) · [装备与修补](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/装备与修补) · [弹药与爆燃](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/弹药与爆燃) |
 | 领地经营 | [菌丝建筑](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/菌丝建筑) · [投喂与空壳兵](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/投喂与空壳兵) · [洞穴与蘑菇树](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/洞穴与蘑菇树) |
 | 服务器 | [世界设置、控制台与卸载](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/房主指南) |
 
-内容依据模组 1.4.1 的配方、数值和行为脚本整理。图标来自模组。此仓库提供玩家文档和网页阅读器，不包含模组安装包。
+内容依据模组 3.0.0 的配方、数值和行为脚本整理。图标来自模组。此仓库提供玩家文档和网页阅读器，不包含模组安装包。
 
 ## 离线阅读和维护
 
