@@ -29,7 +29,7 @@ for(const page of items){
  }
  page.body=tmp.innerHTML
 }
-const hero='<section class="hero"><div><div class="eyebrow">饥荒联机版　/　模组手册　·　v3.0.0</div><h1>瘟疫孢子</h1><p>从第一面防毒护盾，到六阶主根与菌丝母体。</p><div class="actions"><a href="#start">新手入门 <span>→</span></a><a href="#recipes">查看配方</a></div></div></section>'
+const hero='<section class="hero"><div><div class="eyebrow">饥荒联机版　/　模组手册　·　v3.0.1</div><h1>瘟疫孢子</h1><p>游戏内按 Esc 打开手册，或在聊天框输入 /plaguehelp。</p><div class="actions"><a href="#start">新手入门 <span>→</span></a><a href="#recipes">查看配方</a></div></div></section>'
 const shortcuts='<div class="shortcuts">'+[['core','六阶供奉'],['boss','母体攻略'],['ammo','弹药效果'],['caves','三色树种']].map(([id,label])=>'<a href="#'+id+'">'+icon(lookup(id).icon)+'<b>'+label+'</b><span>›</span></a>').join('')+'</div>'
 function drawer(open){
  $('#side').classList.toggle('open',open)
@@ -50,7 +50,7 @@ function render(){
  const sections=index.filter(p=>p.page===page&&p.id!==page.id)
  const title='<div class="crumb"><a href="#home">手册首页</a>　/　'+page.group+'</div><h1>'+page.title+'</h1>'
  const links='<div class="contents">'+sections.map(s=>'<a href="#'+s.id+'">'+s.caption+'</a>').join('')+'</div>'
- const foot=(home?'':'<div class="pager">'+[items[pos-1],items[pos+1]||items[0]].map((n,i)=>'<a href="#'+n.id+'">'+(i?'':'←　')+n.label+(i?'　→':'')+'</a>').join('')+'</div>')+'<footer>瘟疫孢子　·　v3.0.0 <a href="https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/'+encodeURIComponent(page.file)+'" target="_blank" rel="noopener">在 GitHub 阅读 ↗</a></footer>'
+ const foot=(home?'':'<div class="pager">'+[items[pos-1],items[pos+1]||items[0]].map((n,i)=>'<a href="#'+n.id+'">'+(i?'':'←　')+n.label+(i?'　→':'')+'</a>').join('')+'</div>')+'<footer>瘟疫孢子　·　v3.0.1 <a href="https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/'+encodeURIComponent(page.file)+'" target="_blank" rel="noopener">在 GitHub 阅读 ↗</a></footer>'
  main.dataset.page=page.id
  main.innerHTML=(home?hero+shortcuts:title+links)+'<article>'+page.body+'</article>'+foot
  drawer(false);dismiss()

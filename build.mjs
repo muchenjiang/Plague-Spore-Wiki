@@ -6,6 +6,7 @@ const source=process.argv[2]
 if(!source) throw new Error('请指定 Wiki 副本路径')
 const chapters=[
  ['Home','手册首页','home','plague_core','导览'],
+ ['游戏内手册','游戏内手册','guide','plague_launcher','导览'],
  ['新手入门','新手入门','start','plague_shield','导览'],
  ['配方图鉴','配方图鉴','recipes','spore_particle','图鉴与战斗'],
  ['生物与材料','生物与材料','materials','dead_eye','图鉴与战斗'],

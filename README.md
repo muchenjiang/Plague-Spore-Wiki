@@ -1,10 +1,12 @@
 # <img src="icons/plague_core.png" width="52" align="middle" alt=""> 瘟疫孢子 · Plague Spore
 
-《饥荒联机版》模组中文玩家 Wiki　·　作者 **沐小白**　·　适用 **v3.0.0**
+《饥荒联机版》模组中文玩家 Wiki　·　作者 **沐小白**　·　适用 **v3.0.1**
 
 **[阅读 GitHub Wiki](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki)**　｜　**[搜索玩家手册](https://muchenjiang.github.io/Plague-Spore-Wiki/)**
 
-从[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3861576128)获取模组。3.0.0 开放六阶共生、工兵调岗和[菌丝母体战](https://muchenjiang.github.io/Plague-Spore-Wiki/#boss)。房主可在[房主指南](https://muchenjiang.github.io/Plague-Spore-Wiki/#server)对照数值预设和母体难度。
+从[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3861576128)获取模组。3.0.1 新增[游戏内手册](https://muchenjiang.github.io/Plague-Spore-Wiki/#guide)，修复空壳兵脚本加载问题。按 **Esc → 瘟疫孢子 · 手册** 或在聊天框输入 `/plaguehelp`，即可用简中或英文查阅 11 章操作说明。
+
+进阶玩家可查看[菌丝母体战](https://muchenjiang.github.io/Plague-Spore-Wiki/#boss)。房主可在[房主指南](https://muchenjiang.github.io/Plague-Spore-Wiki/#server)对照数值预设和母体难度。
 
 第一次发现紫色地皮？先在边缘找毒棘孢虫，拿到孢子微粒和荧光毒棘后，回炼金引擎做一面防毒护盾。想体验菌丝建筑与高阶武器，记得保留天然核心。
 
@@ -16,7 +18,7 @@
 | 领地经营 | [菌丝建筑](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/菌丝建筑) · [投喂与空壳兵](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/投喂与空壳兵) · [洞穴与蘑菇树](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/洞穴与蘑菇树) |
 | 服务器 | [世界设置、控制台与卸载](https://github.com/muchenjiang/Plague-Spore-Wiki/wiki/房主指南) |
 
-内容依据模组 3.0.0 的配方、数值和行为脚本整理。图标来自模组。此仓库提供玩家文档和网页阅读器，不包含模组安装包。
+内容依据模组 3.0.1 的配方、数值和行为脚本整理。图标来自模组。此仓库提供玩家文档和网页阅读器，不包含模组安装包。
 
 ## 离线阅读和维护
 
